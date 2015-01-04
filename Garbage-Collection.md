@@ -3,6 +3,7 @@
  * Using MEM_WRITE_WATCH to detect old generation to new generation reference. See `Mm::Area::IsModified()` ["tinycl/win/tincl_win_mm.cpp"](https://github.com/eval1749/tiny-common-lisp/blob/master/tinycl/win/tinycl_win_mm.cpp)
 
 ## Code Annotation for Object Reference
+Defined in `FunObj::Annot::Kind` in ["tinycl/arch/x86/tincl_x86.h"](https://github.com/eval1749/tiny-common-lisp/blob/master/tinycl/arch/x86/tincl_x86.h)
  1. Lisp value
  2. Named callee
  3. Local callee, resides in same code block
