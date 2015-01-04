@@ -17,7 +17,8 @@ Defined in `FunObj::Annot::Kind` in ["tinycl/arch/x86/tincl_x86.h"](https://gith
  11. Closed variable; closed-cell or fixnum
  12. Dll link; DLL name and function name are stored in code block
  13. Not used
- 14. Absolute label (?)
+ 14. Absolute label; Mod_Disp32 and `DD` pseudo instruction.
+  * `Asm::emitEa()` in ["tinycl/arch/x86/tincl_x86_asm.h"](https://github.com/eval1749/tiny-common-lisp/blob/master/tinycl/arch/x86/tincl_x86_asm.h) produces this annotation.
  15. Not used
 
 ## GC Map - Register Usage Code Annotation
